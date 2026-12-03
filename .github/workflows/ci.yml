@@ -1,4 +1,4 @@
-# Goal - I have to Lint, Build, Test the code for Frontend & Backend
+# Goal - I have to Lint, Build, Test the code for Frontend & Backend > KOS
 # then Push the images to DockerHub 
 name: CI
 
